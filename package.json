@@ -1,0 +1,31 @@
+{
+  "name": "deepseek-balance-hud",
+  "version": "1.0.0",
+  "description": "DeepSeek API balance tracker — displays real-time balance in Claude Code HUD or as a standalone CLI tool",
+  "type": "module",
+  "main": "fetch-balance.js",
+  "bin": {
+    "deepseek-balance": "./fetch-balance.js"
+  },
+  "files": [
+    "fetch-balance.js",
+    "hud-config.json",
+    "README.md"
+  ],
+  "keywords": [
+    "deepseek",
+    "balance",
+    "claude-code",
+    "hud",
+    "claude-hud",
+    "api",
+    "cost-tracking",
+    "credits"
+  ],
+  "author": "mgtx-0910",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mgtx-0910/deepseek-balance-hud.git"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "_description": "Add this snippet to your Claude HUD config.json to display DeepSeek balance",
+  "_note": "The snapshot file is written by fetch-balance.js. Run it as a SessionStart hook to keep balance fresh.",
+
+  "display": {
+    "showUsage": true,
+    "externalUsagePath": "~/.claude/plugins/deepseek-balance-hud/.snapshots/balance.json",
+    "externalUsageFreshnessMs": 600000
+  }
+}
